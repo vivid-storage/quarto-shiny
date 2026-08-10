@@ -1,0 +1,8 @@
+project:
+  type: default
+
+# Project mode plus a declared resource is what makes quarto write static asset paths into the
+# generated app.py. vivid-serving-tests fetches www/custom.css from the deployed app to check
+# those paths are usable.
+resources:
+  - www/
