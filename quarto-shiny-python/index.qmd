@@ -2,6 +2,9 @@
 title: "Interactive Data Explorer with Shiny"
 format: html
 server: shiny
+include-in-header:
+  - text: |
+      <link rel="stylesheet" href="www/custom.css">
 ---
 
 ```{python}
